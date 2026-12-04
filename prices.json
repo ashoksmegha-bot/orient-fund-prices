@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-04T04:18:30Z",
+ "checked_utc": "2026-12-04T14:52:20Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -75,10 +75,10 @@
   },
   "067": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "LU2233258073",
    "name": "HSBC ISLAMIC GLOBAL EQUITY INDEX \"BC\" (USD) ACC",
-   "nav": 19.11,
+   "nav": 19.16,
    "src": "FT Markets",
    "src_name": "HSBC Islamic Funds - HSBC Islamic Global Equity Index Fund BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2233258073:USD"
@@ -216,10 +216,10 @@
   },
   "090": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00BVG1NY86",
    "name": "FTGF CLEARBRIDGE US LARGE CAP GROWTH \"X\" (USD) ACC",
-   "nav": 395.91,
+   "nav": 398.26,
    "src": "FT Markets",
    "src_name": "FTGF ClearBridge US Large Cap Growth Fund Class X US$ Accumulating",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BVG1NY86:USD"
@@ -497,10 +497,10 @@
   },
   "133": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "LU0130103749",
    "name": "HARRIS OAKMARK GLOBAL EQUITY FUND \"I\" ACC",
-   "nav": 648.66,
+   "nav": 646.11,
    "src": "FT Markets",
    "src_name": "Natixis International Funds (Lux) I - Harris Oakmark Global Equity Fund I/A (USD)",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0130103749:USD"
@@ -787,10 +787,10 @@
   },
   "166": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "LU1039522393",
    "name": "RASMALA GLOBAL SUKUK \"A\" (USD) ACC",
-   "nav": 148.0,
+   "nav": 147.87,
    "src": "FT Markets",
    "src_name": "Rasmala Investment Funds - Rasmala Global Sukuk Fund Rasmala USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1039522393:USD"
@@ -817,10 +817,10 @@
   },
   "172": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "LU0121174428",
    "name": "GOLDMAN SACHS GLOBAL SOCIAL IMPACT EQUITY \"X\" (USD) ACC",
-   "nav": 2044.64,
+   "nav": 2061.49,
    "src": "FT Markets",
    "src_name": "Goldman Sachs Global Social Impact Equity - X Cap USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0121174428:USD"
@@ -877,17 +877,17 @@
   },
   "178": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00B23Z8S99",
    "name": "FTGF ROYCE US SMALL CAP OPPORTUNITY \"P\" (U SD) ACC",
-   "nav": 560.59,
+   "nav": 564.86,
    "src": "FT Markets",
    "src_name": "FTGF Royce US Small Cap Opportunity Fund Premier Class US$ Accumulating",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B23Z8S99:USD"
   },
   "179": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00BK5WVZ23",
    "name": "PIMCO INCOME \"R\" (USD) ACC",
    "nav": 12.6,
@@ -897,41 +897,41 @@
   },
   "180": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "LU0861579349",
    "name": "AB LOW VOLATILITY EQUITY PORTFOLIO \"I\" (USD) ACC",
-   "nav": 60.79,
+   "nav": 60.67,
    "src": "FT Markets",
    "src_name": "AB SICAV I - Low Volatility Equity Portfolio I Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0861579349:USD"
   },
   "181": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00B62WG306",
    "isin_checked": true,
    "name": "ISHARES DEVELOPED WORLD INDEX (IE) \"I\" (USD) ACC",
-   "nav": 47.41,
+   "nav": 47.5,
    "src": "BlackRock",
    "src_name": "iShares Developed World Index Fund (IE)",
    "url": "https://www.blackrock.com/ch/individual/en/products/228634/blackrock-blk-developed-world-index-inst-acc-usd-fund"
   },
   "182": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00B4L8GV30",
    "name": "ISHARES EUROPE INDEX (IE) \"I\" (USD) INC",
-   "nav": 23.87,
+   "nav": 23.84,
    "src": "FT Markets",
    "src_name": "iShares Europe Index Fund (IE) Institutional Dist USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B4L8GV30:USD"
   },
   "183": {
    "cur": "USD",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "isin": "IE00B1W56K18",
    "name": "ISHARES NORTH AMERICA INDEX (IE) \"I\" (USD) ACC",
-   "nav": 61.34,
+   "nav": 61.4,
    "src": "FT Markets",
    "src_name": "iShares North America Index Fund (IE) Institutional Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B1W56K18:USD"
