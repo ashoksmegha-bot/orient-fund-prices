@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-07T00:14:44Z",
+ "checked_utc": "2026-12-07T08:17:25Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -75,10 +75,10 @@
   },
   "067": {
    "cur": "USD",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "isin": "LU2233258073",
    "name": "HSBC ISLAMIC GLOBAL EQUITY INDEX \"BC\" (USD) ACC",
-   "nav": 19.16,
+   "nav": 18.75,
    "src": "FT Markets",
    "src_name": "HSBC Islamic Funds - HSBC Islamic Global Equity Index Fund BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2233258073:USD"
