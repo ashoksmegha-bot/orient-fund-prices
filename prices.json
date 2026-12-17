@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-16T19:28:35Z",
+ "checked_utc": "2026-12-17T01:48:23Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -25,10 +25,10 @@
   },
   "060": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0346391245",
    "name": "FIDELITY INDIA FOCUS \"Y\" (USD)",
-   "nav": 30.84,
+   "nav": 30.7,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - India Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346391245:USD"
@@ -166,17 +166,17 @@
   },
   "080": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0180457029",
    "name": "PICTET INDIAN EQUITIES \"I\" ACC",
-   "nav": 1043.52,
+   "nav": 1033.19,
    "src": "FT Markets",
    "src_name": "Pictet-Indian Equities I USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0180457029:USD"
   },
   "083": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0346392565",
    "name": "US DOLLAR CASH \"Y\" USD ACC",
    "nav": 13.1,
@@ -186,17 +186,17 @@
   },
   "086": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0318941159",
    "name": "FIDELITY FUNDS ASIA EQUITY ESG \"Y\" (USD) ACC",
-   "nav": 22.4,
+   "nav": 22.39,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Asia Equity ESG Fund Y-ACC-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0318941159:USD"
   },
   "087": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0346390940",
    "name": "FIDELITY EMERGING MARKETS \"Y\"",
    "nav": 20.71,
@@ -256,10 +256,10 @@
   },
   "094": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0346390866",
    "name": "FIDELITY CHINA FOCUS \"Y\"",
-   "nav": 23.89,
+   "nav": 23.61,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - China Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390866:USD"
@@ -316,10 +316,10 @@
   },
   "106": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0896351102",
    "name": "FIDELITY FUNDS - GLOBAL BOND \"Y\" (USD) ACC",
-   "nav": 10.67,
+   "nav": 10.64,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Bond Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0896351102:USD"
@@ -336,10 +336,10 @@
   },
   "110": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU1560650563",
    "name": "FIDELITY GLOBAL TECHNOLOGY \"Y\" (USD) ACC",
-   "nav": 55.01,
+   "nav": 54.78,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Technology Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1560650563:USD"
@@ -367,30 +367,30 @@
   },
   "114": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0168448610",
    "name": "PICTET CHINA EQUITIES \"I\" (USD) ACC",
-   "nav": 552.9,
+   "nav": 551.86,
    "src": "FT Markets",
    "src_name": "Pictet-China Equities I USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0168448610:USD"
   },
   "115": {
    "cur": "USD",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "isin": "LU0862302089",
    "name": "UBAM GLOBAL HIGH YIELD SOLUTION \"U\" (USD) ACC",
-   "nav": 189.59,
+   "nav": 189.46,
    "src": "FT Markets",
    "src_name": "UBAM - Global High Yield Solution UC USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0862302089:USD"
   },
   "116": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0370789132",
    "name": "FIDELITY FUNDS GLOBAL THEMATIC OPPORTUNITIES \"Y\" (USD) ACC",
-   "nav": 30.91,
+   "nav": 30.81,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Thematic Opportunities Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0370789132:USD"
@@ -447,10 +447,10 @@
   },
   "124": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0954275532",
    "name": "HSBC GIF INDIAN EQUITY \"BC\" (USD) ACC",
-   "nav": 29.1,
+   "nav": 28.79,
    "src": "FT Markets",
    "src_name": "HSBC Global Investment Funds - Indian Equity BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0954275532:USD"
@@ -497,10 +497,10 @@
   },
   "133": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0130103749",
    "name": "HARRIS OAKMARK GLOBAL EQUITY FUND \"I\" ACC",
-   "nav": 617.69,
+   "nav": 616.93,
    "src": "FT Markets",
    "src_name": "Natixis International Funds (Lux) I - Harris Oakmark Global Equity Fund I/A (USD)",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0130103749:USD"
@@ -537,10 +537,10 @@
   },
   "140": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0346392482",
    "name": "FIDELITY US DOLLAR BOND \"Y\" ACC",
-   "nav": 17.91,
+   "nav": 17.88,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - US Dollar Bond Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346392482:USD"
@@ -837,10 +837,10 @@
   },
   "174": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0333811072",
    "name": "GOLDMAN SACHS INDIA EQUITY PORTFOLIO \"I\" ACC",
-   "nav": 48.72,
+   "nav": 48.38,
    "src": "FT Markets",
    "src_name": "Goldman Sachs India Equity Portfolio I Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0333811072:USD"
@@ -968,10 +968,10 @@
   },
   "187": {
    "cur": "USD",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "isin": "LU0605515963",
    "name": "FIDELITY GLOBAL DIVIDEND \"Y\" (USD) ACC",
-   "nav": 42.03,
+   "nav": 41.65,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Dividend Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0605515963:USD"
