@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-18T05:23:57Z",
+ "checked_utc": "2026-12-18T12:45:52Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -75,10 +75,10 @@
   },
   "067": {
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "isin": "LU2233258073",
    "name": "HSBC ISLAMIC GLOBAL EQUITY INDEX \"BC\" (USD) ACC",
-   "nav": 17.97,
+   "nav": 18.63,
    "src": "FT Markets",
    "src_name": "HSBC Islamic Funds - HSBC Islamic Global Equity Index Fund BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2233258073:USD"
@@ -817,10 +817,10 @@
   },
   "172": {
    "cur": "USD",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "isin": "LU0121174428",
    "name": "GOLDMAN SACHS GLOBAL SOCIAL IMPACT EQUITY \"X\" (USD) ACC",
-   "nav": 1977.48,
+   "nav": 2013.64,
    "src": "FT Markets",
    "src_name": "Goldman Sachs Global Social Impact Equity - X Cap USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0121174428:USD"
