@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-18T19:46:46Z",
+ "checked_utc": "2026-12-19T00:31:06Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -166,10 +166,10 @@
   },
   "080": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0180457029",
    "name": "PICTET INDIAN EQUITIES \"I\" ACC",
-   "nav": 1035.68,
+   "nav": 1040.09,
    "src": "FT Markets",
    "src_name": "Pictet-Indian Equities I USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0180457029:USD"
@@ -358,11 +358,12 @@
    "cur": "USD",
    "date": "2026-12-18",
    "isin": "LU0252969075",
+   "isin_checked": true,
    "name": "BGF WORLD ENERGY \"D2\" ACC",
    "nav": 41.48,
-   "src": "FT Markets",
-   "src_name": "BlackRock Global Funds - World Energy Fund D2",
-   "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0252969075:USD"
+   "src": "BlackRock",
+   "src_name": "BGF World Energy Fund",
+   "url": "https://www.blackrock.com/ae/intermediaries/products/229924/blackrock-world-energy-d2-usd-fund"
   },
   "114": {
    "cur": "USD",
@@ -568,21 +569,23 @@
    "cur": "USD",
    "date": "2026-12-18",
    "isin": "LU0411709560",
+   "isin_checked": true,
    "name": "BGF ASIAN DRAGON \"D2\" (USD) ACC",
    "nav": 72.52,
-   "src": "FT Markets",
-   "src_name": "BlackRock Global Funds - Asian Dragon Fund D2",
-   "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0411709560:USD"
+   "src": "BlackRock",
+   "src_name": "BGF Asian Dragon Fund",
+   "url": "https://www.blackrock.com/ae/intermediaries/products/229404/blackrock-asian-dragon-d2-usd-fund"
   },
   "145": {
    "cur": "USD",
    "date": "2026-12-18",
    "isin": "LU0719319435",
+   "isin_checked": true,
    "name": "BGF CHINA BOND \"D2\" (USD) ACC",
    "nav": 16.89,
-   "src": "FT Markets",
-   "src_name": "BlackRock Global Funds - China Bond Fund D2",
-   "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0719319435:USD"
+   "src": "BlackRock",
+   "src_name": "BGF China Bond Fund",
+   "url": "https://www.blackrock.com/ae/intermediaries/products/228438/blackrock-renminbi-bond-d2-usd-fund"
   },
   "146": {
    "cur": "USD",
@@ -628,22 +631,22 @@
   },
   "150": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0827877472",
    "isin_checked": true,
    "name": "BGF EURO BOND \"D2\" (USD) ACC",
-   "nav": 31.54,
+   "nav": 31.47,
    "src": "BlackRock",
    "src_name": "BGF Euro Bond Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241480/blackrock-euro-bond-d2-usd-fund"
   },
   "151": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0827878280",
    "isin_checked": true,
    "name": "BGF EURO MARKETS \"D2\" (USD) ACC",
-   "nav": 65.36,
+   "nav": 65.67,
    "src": "BlackRock",
    "src_name": "BGF Euro-Markets Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243805/blackrock-euro-markets-d2-usd-fund"
@@ -661,22 +664,22 @@
   },
   "153": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU1984140779",
    "isin_checked": true,
    "name": "BGF EUROPEAN EQUITY INCOME \"D2\" (USD) ACC",
-   "nav": 39.61,
+   "nav": 39.95,
    "src": "BlackRock",
    "src_name": "BGF European Equity Income Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/308645/blackrock-european-equity-income-fund"
   },
   "154": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0827879411",
    "isin_checked": true,
    "name": "BGF EUROPEAN VALUE \"D2\" (USD) ACC",
-   "nav": 166.38,
+   "nav": 167.73,
    "src": "BlackRock",
    "src_name": "BGF European Value Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243870/blackrock-european-value-d2-usd-fund"
@@ -723,11 +726,11 @@
   },
   "159": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0827883108",
    "isin_checked": true,
    "name": "BGF JAPAN SMALL & MIDCAP OPPORTUNITIES \"D2\" (USD) ACC",
-   "nav": 117.53,
+   "nav": 117.65,
    "src": "BlackRock",
    "src_name": "BGF Japan Small & MidCap Opportunities Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241684/blackrock-japan-small-midcap-opps-d2-usd-fund"
@@ -834,10 +837,10 @@
   },
   "174": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU0333811072",
    "name": "GOLDMAN SACHS INDIA EQUITY PORTFOLIO \"I\" ACC",
-   "nav": 48.62,
+   "nav": 48.73,
    "src": "FT Markets",
    "src_name": "Goldman Sachs India Equity Portfolio I Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0333811072:USD"
