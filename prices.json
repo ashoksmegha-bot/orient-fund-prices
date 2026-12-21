@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-21T05:41:40Z",
+ "checked_utc": "2026-12-21T15:20:45Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -75,10 +75,10 @@
   },
   "067": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU2233258073",
    "name": "HSBC ISLAMIC GLOBAL EQUITY INDEX \"BC\" (USD) ACC",
-   "nav": 18.63,
+   "nav": 18.87,
    "src": "FT Markets",
    "src_name": "HSBC Islamic Funds - HSBC Islamic Global Equity Index Fund BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2233258073:USD"
@@ -777,20 +777,20 @@
   },
   "165": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "IE00BYMM2054",
    "name": "OLD MUTUAL GLOBAL ISLAMIC EQUITY 'D' (USD) ACC",
-   "nav": 25.72,
+   "nav": 25.99,
    "src": "FT Markets",
    "src_name": "Russell Investment Company plc - Old Mutual Global Islamic Equity Fund D Hybrid Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BYMM2054:USD"
   },
   "166": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "LU1039522393",
    "name": "RASMALA GLOBAL SUKUK \"A\" (USD) ACC",
-   "nav": 148.19,
+   "nav": 148.21,
    "src": "FT Markets",
    "src_name": "Rasmala Investment Funds - Rasmala Global Sukuk Fund Rasmala USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1039522393:USD"
@@ -827,10 +827,10 @@
   },
   "173": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "IE000ILYNRB3",
    "name": "ARYABHATA INDIA \"RDR\" (USD) ACC",
-   "nav": 15.97,
+   "nav": 16.02,
    "src": "FT Markets",
    "src_name": "Aryabhata India Fund RDR USD Accumulating",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE000ILYNRB3:USD"
@@ -907,31 +907,31 @@
   },
   "181": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "IE00B62WG306",
    "isin_checked": true,
    "name": "ISHARES DEVELOPED WORLD INDEX (IE) \"I\" (USD) ACC",
-   "nav": 45.95,
+   "nav": 46.56,
    "src": "BlackRock",
    "src_name": "iShares Developed World Index Fund (IE)",
    "url": "https://www.blackrock.com/ch/individual/en/products/228634/blackrock-blk-developed-world-index-inst-acc-usd-fund"
   },
   "182": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "IE00B4L8GV30",
    "name": "ISHARES EUROPE INDEX (IE) \"I\" (USD) INC",
-   "nav": 22.81,
+   "nav": 23.03,
    "src": "FT Markets",
    "src_name": "iShares Europe Index Fund (IE) Institutional Dist USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B4L8GV30:USD"
   },
   "183": {
    "cur": "USD",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "isin": "IE00B1W56K18",
    "name": "ISHARES NORTH AMERICA INDEX (IE) \"I\" (USD) ACC",
-   "nav": 59.71,
+   "nav": 60.57,
    "src": "FT Markets",
    "src_name": "iShares North America Index Fund (IE) Institutional Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B1W56K18:USD"
@@ -998,10 +998,10 @@
   },
   "202": {
    "cur": "USD",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "isin": "LU2027376685",
    "name": "MULTIPARTNER SICAV TATA INDIA EQUITY FUND \"R\" (USD) ACC",
-   "nav": 118.38,
+   "nav": 116.89,
    "src": "FT Markets",
    "src_name": "Multipartner Sicav Tata India Equity Fund R USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2027376685:USD"
