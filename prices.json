@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-22T19:20:55Z",
+ "checked_utc": "2026-12-23T01:25:47Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -25,10 +25,10 @@
   },
   "060": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0346391245",
    "name": "FIDELITY INDIA FOCUS \"Y\" (USD)",
-   "nav": 30.74,
+   "nav": 30.51,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - India Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346391245:USD"
@@ -45,10 +45,10 @@
   },
   "063": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0976566736",
    "name": "FRANKLIN TECHNOLOGY \"W\" (USD) ACC",
-   "nav": 89.0,
+   "nav": 87.15,
    "src": "FT Markets",
    "src_name": "Franklin Technology Fund W (Acc) USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976566736:USD"
@@ -125,10 +125,10 @@
   },
   "074": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0792613431",
    "name": "TEMPLETON GLOBAL TOTAL RETURN \"W\" (USD) ACC",
-   "nav": 12.06,
+   "nav": 12.04,
    "src": "FT Markets",
    "src_name": "Templeton Global Total Return Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792613431:USD"
@@ -166,17 +166,17 @@
   },
   "080": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0180457029",
    "name": "PICTET INDIAN EQUITIES \"I\" ACC",
-   "nav": 1032.56,
+   "nav": 1023.13,
    "src": "FT Markets",
    "src_name": "Pictet-Indian Equities I USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0180457029:USD"
   },
   "083": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0346392565",
    "name": "US DOLLAR CASH \"Y\" USD ACC",
    "nav": 13.11,
@@ -186,20 +186,20 @@
   },
   "086": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0318941159",
    "name": "FIDELITY FUNDS ASIA EQUITY ESG \"Y\" (USD) ACC",
-   "nav": 22.98,
+   "nav": 22.64,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Asia Equity ESG Fund Y-ACC-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0318941159:USD"
   },
   "087": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0346390940",
    "name": "FIDELITY EMERGING MARKETS \"Y\"",
-   "nav": 21.59,
+   "nav": 21.16,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Emerging Markets Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390940:USD"
@@ -226,10 +226,10 @@
   },
   "091": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0792612896",
    "name": "TEMPLETON ASIAN GROWTH \"W\" (USD) ACC",
-   "nav": 19.84,
+   "nav": 19.51,
    "src": "FT Markets",
    "src_name": "Templeton Asian Growth Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612896:USD"
@@ -246,20 +246,20 @@
   },
   "093": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0792612466",
    "name": "FRANKLIN U.S. OPPORTUNITIES \"W\" (USD) ACC",
-   "nav": 59.0,
+   "nav": 58.11,
    "src": "FT Markets",
    "src_name": "Franklin U.S. Opportunities Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612466:USD"
   },
   "094": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0346390866",
    "name": "FIDELITY CHINA FOCUS \"Y\"",
-   "nav": 23.87,
+   "nav": 23.94,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - China Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390866:USD"
@@ -316,10 +316,10 @@
   },
   "106": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0896351102",
    "name": "FIDELITY FUNDS - GLOBAL BOND \"Y\" (USD) ACC",
-   "nav": 10.59,
+   "nav": 10.58,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Bond Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0896351102:USD"
@@ -336,10 +336,10 @@
   },
   "110": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU1560650563",
    "name": "FIDELITY GLOBAL TECHNOLOGY \"Y\" (USD) ACC",
-   "nav": 58.2,
+   "nav": 57.49,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Technology Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1560650563:USD"
@@ -377,20 +377,20 @@
   },
   "115": {
    "cur": "USD",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "isin": "LU0862302089",
    "name": "UBAM GLOBAL HIGH YIELD SOLUTION \"U\" (USD) ACC",
-   "nav": 190.89,
+   "nav": 191.02,
    "src": "FT Markets",
    "src_name": "UBAM - Global High Yield Solution UC USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0862302089:USD"
   },
   "116": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0370789132",
    "name": "FIDELITY FUNDS GLOBAL THEMATIC OPPORTUNITIES \"Y\" (USD) ACC",
-   "nav": 32.41,
+   "nav": 32.13,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Thematic Opportunities Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0370789132:USD"
@@ -407,20 +407,20 @@
   },
   "119": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU1992939584",
    "name": "TEMPLETON EUROPEAN INSIGHTS \"W\" (EUR) ACC A",
-   "nav": 17.93,
+   "nav": 18.02,
    "src": "FT Markets",
    "src_name": "Templeton European Insights Fund Class W (acc) USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1992939584:USD"
   },
   "120": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0976566496",
    "name": "FRANKLIN BIOTECHNOLOGY DISCOVERY \"W\" (USD) ACC",
-   "nav": 35.44,
+   "nav": 35.24,
    "src": "FT Markets",
    "src_name": "Franklin Biotechnology Discovery Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976566496:USD"
@@ -447,10 +447,10 @@
   },
   "124": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0954275532",
    "name": "HSBC GIF INDIAN EQUITY \"BC\" (USD) ACC",
-   "nav": 28.73,
+   "nav": 28.47,
    "src": "FT Markets",
    "src_name": "HSBC Global Investment Funds - Indian Equity BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0954275532:USD"
@@ -477,10 +477,10 @@
   },
   "129": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0792612383",
    "name": "FRANKLIN INDIA \"W\" (USD) ACC",
-   "nav": 37.74,
+   "nav": 37.48,
    "src": "FT Markets",
    "src_name": "Franklin India Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612383:USD"
@@ -537,7 +537,7 @@
   },
   "140": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0346392482",
    "name": "FIDELITY US DOLLAR BOND \"Y\" ACC",
    "nav": 17.77,
@@ -807,10 +807,10 @@
   },
   "168": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0976564954",
    "name": "TEMPLETON LATIN AMERICA \"W\" (USD) ACC",
-   "nav": 10.44,
+   "nav": 10.42,
    "src": "FT Markets",
    "src_name": "Templeton Latin America Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976564954:USD"
@@ -837,10 +837,10 @@
   },
   "174": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0333811072",
    "name": "GOLDMAN SACHS INDIA EQUITY PORTFOLIO \"I\" ACC",
-   "nav": 48.35,
+   "nav": 47.84,
    "src": "FT Markets",
    "src_name": "Goldman Sachs India Equity Portfolio I Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0333811072:USD"
@@ -857,20 +857,20 @@
   },
   "176": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU1586275312",
    "name": "FRANKLIN INCOME \"W\" (USD) ACC",
-   "nav": 16.99,
+   "nav": 17.0,
    "src": "FT Markets",
    "src_name": "Franklin Income Fund W(Acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1586275312:USD"
   },
   "177": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU2432581036",
    "name": "FRANKLIN SHARIAH TECHNOLOGY \"W\" (USD) ACC",
-   "nav": 21.84,
+   "nav": 21.32,
    "src": "FT Markets",
    "src_name": "Franklin Shariah Technology Fund W (acc) USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2432581036:USD"
@@ -938,17 +938,17 @@
   },
   "184": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU3094265504",
    "name": "FRANKLIN NEXTSTEP GROWTH \"I\" (USD) ACC",
-   "nav": 11.21,
+   "nav": 11.2,
    "src": "FT Markets",
    "src_name": "Franklin NextStep Growth Fund I(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU3094265504:USD"
   },
   "185": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU3094265413",
    "name": "FRANKLIN NEXTSTEP MODERATE \"I\" (USD) ACC",
    "nav": 11.03,
@@ -958,7 +958,7 @@
   },
   "186": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU3094265330",
    "name": "FRANKLIN NEXTSTEP CONSERVATIVE \"I\" (USD) ACC",
    "nav": 10.62,
@@ -968,10 +968,10 @@
   },
   "187": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU0605515963",
    "name": "FIDELITY GLOBAL DIVIDEND \"Y\" (USD) ACC",
-   "nav": 42.45,
+   "nav": 42.68,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Dividend Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0605515963:USD"
