@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-23T09:59:57Z",
+ "checked_utc": "2026-12-23T19:00:39Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -35,7 +35,7 @@
   },
   "062": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1740659344",
    "name": "ALLIANZ GLOBAL FLOATING RATE NOTES PLUS \"RT\" (USD) ACC",
    "nav": 13.23,
@@ -55,10 +55,10 @@
   },
   "065": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0863495239",
    "name": "KOTAK FUNDS - INDIA GROWTH FUND \"C\" (USD) ACC",
-   "nav": 17.11,
+   "nav": 17.24,
    "src": "FT Markets",
    "src_name": "Kotak Funds - India Growth Fund C USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0863495239:USD"
@@ -75,20 +75,20 @@
   },
   "067": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU2233258073",
    "name": "HSBC ISLAMIC GLOBAL EQUITY INDEX \"BC\" (USD) ACC",
-   "nav": 19.05,
+   "nav": 18.89,
    "src": "FT Markets",
    "src_name": "HSBC Islamic Funds - HSBC Islamic Global Equity Index Fund BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2233258073:USD"
   },
   "068": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0837970705",
    "name": "abrdn SICAV I - ALL CHINA SUSTAINABLE EQUITY \"X\" (USD) ACC",
-   "nav": 10.83,
+   "nav": 10.87,
    "src": "FT Markets",
    "src_name": "abrdn SICAV I - All China Sustainable Equity Fund X Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0837970705:USD"
@@ -135,11 +135,11 @@
   },
   "075": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0776122383",
    "isin_checked": true,
    "name": "BGF ASIAN TIGER BOND \"D2\" ACC",
-   "nav": 15.28,
+   "nav": 15.27,
    "src": "BlackRock",
    "src_name": "BGF Asian Tiger Bond Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229043/blackrock-asian-tiger-bond-d2-usd-fund"
@@ -206,10 +206,10 @@
   },
   "088": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0895805793",
    "name": "JUPITER DYNAMIC BOND \"D\" (USDHDG) ACC",
-   "nav": 16.26,
+   "nav": 16.24,
    "src": "FT Markets",
    "src_name": "Jupiter Dynamic Bond D USD Hsc Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0895805793:USD"
@@ -236,10 +236,10 @@
   },
   "092": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0946220349",
    "name": "JUPITER FINANCIAL INNOVATION \"D\" (USD) ACC",
-   "nav": 27.92,
+   "nav": 28.03,
    "src": "FT Markets",
    "src_name": "Jupiter Financial Innovation Class D USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0946220349:USD"
@@ -266,20 +266,20 @@
   },
   "097": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1997245508",
    "name": "ALLIANZ CHINA A-SHARES \"RT\" (USD) ACC A",
-   "nav": 14.34,
+   "nav": 14.24,
    "src": "FT Markets",
    "src_name": "Allianz Global Investors Fund - Allianz China A Shares RT USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1997245508:USD"
   },
   "098": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1698898050",
    "name": "ALLIANZ GLOBAL ARTIFICIAL INTELLIGENCE \"RT\" (USD) ACC",
-   "nav": 32.04,
+   "nav": 31.43,
    "src": "FT Markets",
    "src_name": "Allianz Global Investors Fund - Allianz Global Artificial Intelligence RT USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1698898050:USD"
@@ -296,10 +296,10 @@
   },
   "101": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "IE00BYVJRD56",
    "name": "JUPITER ASSET MANAGEMENT SERIES PLC JUPITER GOLD & SILVER \"I\" (USD) ACC",
-   "nav": 41.09,
+   "nav": 40.83,
    "src": "FT Markets",
    "src_name": "Jupiter Gold & Silver Fund I USD Accumulation",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BYVJRD56:USD"
@@ -356,7 +356,7 @@
   },
   "112": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0252969075",
    "isin_checked": true,
    "name": "BGF WORLD ENERGY \"D2\" ACC",
@@ -397,10 +397,10 @@
   },
   "117": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU2048586593",
    "name": "ALLIANZ SMART ENERGY \"RT\" (USD) ACC",
-   "nav": 17.99,
+   "nav": 17.97,
    "src": "FT Markets",
    "src_name": "Allianz Global Investors Fund - Allianz Smart Energy RT USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2048586593:USD"
@@ -427,10 +427,10 @@
   },
   "121": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0955862528",
    "name": "INVESCO GREATER CHINA EQUITY \"Z\" (USD) ACC",
-   "nav": 20.67,
+   "nav": 20.48,
    "src": "FT Markets",
    "src_name": "Invesco Funds - Invesco Greater China Equity Fund Z Accumulation USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0955862528:USD"
@@ -467,10 +467,10 @@
   },
   "126": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0863494851",
    "name": "KOTAK INDIA MIDCAP \"C\" (USD) ACC",
-   "nav": 27.21,
+   "nav": 27.34,
    "src": "FT Markets",
    "src_name": "Kotak Funds - India Midcap Fund C USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0863494851:USD"
@@ -547,7 +547,7 @@
   },
   "141": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1923143488",
    "name": "ALLIANZ DYNAMIC ASIAN HIGH YIELD BOND \"RT\" (USD) ACC",
    "nav": 8.75,
@@ -557,28 +557,28 @@
   },
   "142": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1687709441",
    "name": "ALLIANZ EUROPE EQ GROWTH \"RT\" (USDHDG) ACC",
-   "nav": 17.81,
+   "nav": 17.95,
    "src": "FT Markets",
    "src_name": "Allianz Global Investors Fund - Allianz Europe Equity Growth RT H2 USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1687709441:USD"
   },
   "143": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0411709560",
    "isin_checked": true,
    "name": "BGF ASIAN DRAGON \"D2\" (USD) ACC",
-   "nav": 72.46,
+   "nav": 72.7,
    "src": "BlackRock",
    "src_name": "BGF Asian Dragon Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229404/blackrock-asian-dragon-d2-usd-fund"
   },
   "145": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0719319435",
    "isin_checked": true,
    "name": "BGF CHINA BOND \"D2\" (USD) ACC",
@@ -589,22 +589,22 @@
   },
   "146": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1984140423",
    "isin_checked": true,
    "name": "BGF CONTINENTAL EUROPEAN FLEXIBLE \"D2\" (USD) ACC",
-   "nav": 62.42,
+   "nav": 62.98,
    "src": "BlackRock",
    "src_name": "BGF Continental European Flexible Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/308644/blackrock-continental-european-flexible-fund"
   },
   "147": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1564329206",
    "isin_checked": true,
    "name": "BGF DYNAMIC HIGH INCOME \"D2\" (USD) ACC",
-   "nav": 15.5,
+   "nav": 15.56,
    "src": "BlackRock",
    "src_name": "BGF Dynamic High Income Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/292581/blackrock-dynamic-high-income-fund"
@@ -631,55 +631,55 @@
   },
   "150": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0827877472",
    "isin_checked": true,
    "name": "BGF EURO BOND \"D2\" (USD) ACC",
-   "nav": 31.48,
+   "nav": 31.32,
    "src": "BlackRock",
    "src_name": "BGF Euro Bond Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241480/blackrock-euro-bond-d2-usd-fund"
   },
   "151": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0827878280",
    "isin_checked": true,
    "name": "BGF EURO MARKETS \"D2\" (USD) ACC",
-   "nav": 66.76,
+   "nav": 67.37,
    "src": "BlackRock",
    "src_name": "BGF Euro-Markets Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243805/blackrock-euro-markets-d2-usd-fund"
   },
   "152": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0411709727",
    "isin_checked": true,
    "name": "BGF EUROPEAN \"D2\" (USD) ACC",
-   "nav": 258.86,
+   "nav": 261.18,
    "src": "BlackRock",
    "src_name": "BGF European Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229654/blackrock-european-d2-usd-fund"
   },
   "153": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1984140779",
    "isin_checked": true,
    "name": "BGF EUROPEAN EQUITY INCOME \"D2\" (USD) ACC",
-   "nav": 40.69,
+   "nav": 41.07,
    "src": "BlackRock",
    "src_name": "BGF European Equity Income Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/308645/blackrock-european-equity-income-fund"
   },
   "154": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0827879411",
    "isin_checked": true,
    "name": "BGF EUROPEAN VALUE \"D2\" (USD) ACC",
-   "nav": 170.61,
+   "nav": 172.24,
    "src": "BlackRock",
    "src_name": "BGF European Value Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243870/blackrock-european-value-d2-usd-fund"
@@ -726,11 +726,11 @@
   },
   "159": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0827883108",
    "isin_checked": true,
    "name": "BGF JAPAN SMALL & MIDCAP OPPORTUNITIES \"D2\" (USD) ACC",
-   "nav": 117.81,
+   "nav": 118.05,
    "src": "BlackRock",
    "src_name": "BGF Japan Small & MidCap Opportunities Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241684/blackrock-japan-small-midcap-opps-d2-usd-fund"
@@ -777,30 +777,30 @@
   },
   "165": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "IE00BYMM2054",
    "name": "OLD MUTUAL GLOBAL ISLAMIC EQUITY 'D' (USD) ACC",
-   "nav": 26.2,
+   "nav": 26.03,
    "src": "FT Markets",
    "src_name": "Russell Investment Company plc - Old Mutual Global Islamic Equity Fund D Hybrid Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BYMM2054:USD"
   },
   "166": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "LU1039522393",
    "name": "RASMALA GLOBAL SUKUK \"A\" (USD) ACC",
-   "nav": 148.19,
+   "nav": 148.26,
    "src": "FT Markets",
    "src_name": "Rasmala Investment Funds - Rasmala Global Sukuk Fund Rasmala USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1039522393:USD"
   },
   "167": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1060358063",
    "name": "EMIRATES ISLAMIC GLOBAL BALANCED \"A\" (USD) ACC",
-   "nav": 15.11,
+   "nav": 15.08,
    "src": "FT Markets",
    "src_name": "Emirates NBD SICAV - Emirates Islamic Global Balanced Fund A USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1060358063:USD"
@@ -827,10 +827,10 @@
   },
   "173": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "IE000ILYNRB3",
    "name": "ARYABHATA INDIA \"RDR\" (USD) ACC",
-   "nav": 15.84,
+   "nav": 15.71,
    "src": "FT Markets",
    "src_name": "Aryabhata India Fund RDR USD Accumulating",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE000ILYNRB3:USD"
@@ -907,31 +907,31 @@
   },
   "181": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "IE00B62WG306",
    "isin_checked": true,
    "name": "ISHARES DEVELOPED WORLD INDEX (IE) \"I\" (USD) ACC",
-   "nav": 46.91,
+   "nav": 46.81,
    "src": "BlackRock",
    "src_name": "iShares Developed World Index Fund (IE)",
    "url": "https://www.blackrock.com/ch/individual/en/products/228634/blackrock-blk-developed-world-index-inst-acc-usd-fund"
   },
   "182": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "IE00B4L8GV30",
    "name": "ISHARES EUROPE INDEX (IE) \"I\" (USD) INC",
-   "nav": 23.21,
+   "nav": 23.32,
    "src": "FT Markets",
    "src_name": "iShares Europe Index Fund (IE) Institutional Dist USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B4L8GV30:USD"
   },
   "183": {
    "cur": "USD",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "isin": "IE00B1W56K18",
    "name": "ISHARES NORTH AMERICA INDEX (IE) \"I\" (USD) ACC",
-   "nav": 60.97,
+   "nav": 60.72,
    "src": "FT Markets",
    "src_name": "iShares North America Index Fund (IE) Institutional Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00B1W56K18:USD"
@@ -978,30 +978,30 @@
   },
   "188": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1689658778",
    "name": "MIRAE ASSET INDIA MID CAP EQUITY \"R\" (USD) ACC",
-   "nav": 17.96,
+   "nav": 18.03,
    "src": "FT Markets",
    "src_name": "Mirae Asset Global Discovery Fund - Mirae Asset India Mid Cap Equity Fund R USD Capitalization",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1689658778:USD"
   },
   "189": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU1060357842",
    "name": "EMIRATES WORLD OPPORTUNITIES \"I\" (USD) ACC",
-   "nav": 12.75,
+   "nav": 12.63,
    "src": "FT Markets",
    "src_name": "Emirates NBD SICAV - Emirates World Opportunities Fund I USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1060357842:USD"
   },
   "202": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU2027376685",
    "name": "MULTIPARTNER SICAV TATA INDIA EQUITY FUND \"R\" (USD) ACC",
-   "nav": 115.94,
+   "nav": 116.08,
    "src": "FT Markets",
    "src_name": "Multipartner Sicav Tata India Equity Fund R USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU2027376685:USD"
