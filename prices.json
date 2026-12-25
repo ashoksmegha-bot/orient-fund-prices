@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-24T18:47:02Z",
+ "checked_utc": "2026-12-25T01:21:29Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -25,10 +25,10 @@
   },
   "060": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0346391245",
    "name": "FIDELITY INDIA FOCUS \"Y\" (USD)",
-   "nav": 30.61,
+   "nav": 30.41,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - India Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346391245:USD"
@@ -176,30 +176,30 @@
   },
   "083": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0346392565",
    "name": "US DOLLAR CASH \"Y\" USD ACC",
-   "nav": 13.11,
+   "nav": 13.12,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - US Dollar Cash Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346392565:USD"
   },
   "086": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0318941159",
    "name": "FIDELITY FUNDS ASIA EQUITY ESG \"Y\" (USD) ACC",
-   "nav": 22.65,
+   "nav": 22.93,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Asia Equity ESG Fund Y-ACC-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0318941159:USD"
   },
   "087": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0346390940",
    "name": "FIDELITY EMERGING MARKETS \"Y\"",
-   "nav": 21.15,
+   "nav": 21.46,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Emerging Markets Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390940:USD"
@@ -256,10 +256,10 @@
   },
   "094": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0346390866",
    "name": "FIDELITY CHINA FOCUS \"Y\"",
-   "nav": 24.13,
+   "nav": 24.36,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - China Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390866:USD"
@@ -316,10 +316,10 @@
   },
   "106": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0896351102",
    "name": "FIDELITY FUNDS - GLOBAL BOND \"Y\" (USD) ACC",
-   "nav": 10.56,
+   "nav": 10.58,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Bond Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0896351102:USD"
@@ -336,10 +336,10 @@
   },
   "110": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU1560650563",
    "name": "FIDELITY GLOBAL TECHNOLOGY \"Y\" (USD) ACC",
-   "nav": 57.66,
+   "nav": 58.55,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Technology Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1560650563:USD"
@@ -387,10 +387,10 @@
   },
   "116": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0370789132",
    "name": "FIDELITY FUNDS GLOBAL THEMATIC OPPORTUNITIES \"Y\" (USD) ACC",
-   "nav": 32.26,
+   "nav": 32.73,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Thematic Opportunities Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0370789132:USD"
@@ -447,10 +447,10 @@
   },
   "124": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0954275532",
    "name": "HSBC GIF INDIAN EQUITY \"BC\" (USD) ACC",
-   "nav": 28.55,
+   "nav": 28.28,
    "src": "FT Markets",
    "src_name": "HSBC Global Investment Funds - Indian Equity BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0954275532:USD"
@@ -968,10 +968,10 @@
   },
   "187": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "isin": "LU0605515963",
    "name": "FIDELITY GLOBAL DIVIDEND \"Y\" (USD) ACC",
-   "nav": 42.96,
+   "nav": 43.46,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Dividend Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0605515963:USD"
