@@ -1,9 +1,7 @@
 {
- "checked_utc": "2026-12-25T18:45:29Z",
+ "checked_utc": "2026-12-26T01:12:17Z",
  "count": 99,
- "errors": [
-  "108 FT: TimeoutError The read operation timed out"
- ],
+ "errors": [],
  "funds": {
   "057": {
    "cur": "USD",
@@ -334,7 +332,6 @@
    "nav": 88.9,
    "src": "FT Markets",
    "src_name": "Janus Henderson Horizon Global Technology Leaders Fund H2 USD",
-   "stale": true,
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0828813369:USD"
   },
   "110": {
