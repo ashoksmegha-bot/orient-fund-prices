@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-28T22:29:17Z",
+ "checked_utc": "2026-12-29T07:07:38Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -25,10 +25,10 @@
   },
   "060": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0346391245",
    "name": "FIDELITY INDIA FOCUS \"Y\" (USD)",
-   "nav": 30.41,
+   "nav": 30.44,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - India Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346391245:USD"
@@ -65,10 +65,10 @@
   },
   "066": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0219455952",
    "name": "MFS MERIDIAN EMERGING MARKETS DEBT \"I1\" ACC",
-   "nav": 303.51,
+   "nav": 303.44,
    "src": "FT Markets",
    "src_name": "MFS Meridian Funds - Emerging Markets Debt Fund I1 USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0219455952:USD"
@@ -85,20 +85,20 @@
   },
   "068": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "isin": "LU0837970705",
    "name": "abrdn SICAV I - ALL CHINA SUSTAINABLE EQUITY \"X\" (USD) ACC",
-   "nav": 10.87,
+   "nav": 10.74,
    "src": "FT Markets",
    "src_name": "abrdn SICAV I - All China Sustainable Equity Fund X Acc USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0837970705:USD"
   },
   "070": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0219454633",
    "name": "MFS MERIDIAN GLOBAL EQUITY \"I1\" ACC",
-   "nav": 511.59,
+   "nav": 510.88,
    "src": "FT Markets",
    "src_name": "MFS Meridian Funds - Global Equity Fund I1 USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0219454633:USD"
@@ -176,7 +176,7 @@
   },
   "083": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0346392565",
    "name": "US DOLLAR CASH \"Y\" USD ACC",
    "nav": 13.12,
@@ -186,20 +186,20 @@
   },
   "086": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0318941159",
    "name": "FIDELITY FUNDS ASIA EQUITY ESG \"Y\" (USD) ACC",
-   "nav": 22.93,
+   "nav": 22.65,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Asia Equity ESG Fund Y-ACC-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0318941159:USD"
   },
   "087": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0346390940",
    "name": "FIDELITY EMERGING MARKETS \"Y\"",
-   "nav": 21.46,
+   "nav": 21.17,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Emerging Markets Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390940:USD"
@@ -256,10 +256,10 @@
   },
   "094": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0346390866",
    "name": "FIDELITY CHINA FOCUS \"Y\"",
-   "nav": 24.36,
+   "nav": 24.09,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - China Focus Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346390866:USD"
@@ -377,10 +377,10 @@
   },
   "115": {
    "cur": "USD",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "isin": "LU0862302089",
    "name": "UBAM GLOBAL HIGH YIELD SOLUTION \"U\" (USD) ACC",
-   "nav": 191.06,
+   "nav": 191.46,
    "src": "FT Markets",
    "src_name": "UBAM - Global High Yield Solution UC USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0862302089:USD"
@@ -447,10 +447,10 @@
   },
   "124": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0954275532",
    "name": "HSBC GIF INDIAN EQUITY \"BC\" (USD) ACC",
-   "nav": 28.28,
+   "nav": 28.2,
    "src": "FT Markets",
    "src_name": "HSBC Global Investment Funds - Indian Equity BC",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0954275532:USD"
@@ -537,10 +537,10 @@
   },
   "140": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0346392482",
    "name": "FIDELITY US DOLLAR BOND \"Y\" ACC",
-   "nav": 17.76,
+   "nav": 17.77,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - US Dollar Bond Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0346392482:USD"
@@ -968,10 +968,10 @@
   },
   "187": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0605515963",
    "name": "FIDELITY GLOBAL DIVIDEND \"Y\" (USD) ACC",
-   "nav": 43.46,
+   "nav": 43.18,
    "src": "FT Markets",
    "src_name": "Fidelity Funds - Global Dividend Fund Y-Acc-USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0605515963:USD"
