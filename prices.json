@@ -1,9 +1,7 @@
 {
- "checked_utc": "2026-12-29T17:18:13Z",
+ "checked_utc": "2026-12-29T23:39:14Z",
  "count": 99,
- "errors": [
-  "090 FT: TimeoutError The read operation timed out"
- ],
+ "errors": [],
  "funds": {
   "057": {
    "cur": "USD",
@@ -137,7 +135,7 @@
   },
   "075": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0776122383",
    "isin_checked": true,
    "name": "BGF ASIAN TIGER BOND \"D2\" ACC",
@@ -218,13 +216,12 @@
   },
   "090": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "IE00BVG1NY86",
    "name": "FTGF CLEARBRIDGE US LARGE CAP GROWTH \"X\" (USD) ACC",
-   "nav": 409.12,
+   "nav": 407.84,
    "src": "FT Markets",
    "src_name": "FTGF ClearBridge US Large Cap Growth Fund Class X US$ Accumulating",
-   "stale": true,
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BVG1NY86:USD"
   },
   "091": {
@@ -359,11 +356,11 @@
   },
   "112": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0252969075",
    "isin_checked": true,
    "name": "BGF WORLD ENERGY \"D2\" ACC",
-   "nav": 43.44,
+   "nav": 43.73,
    "src": "BlackRock",
    "src_name": "BGF World Energy Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229924/blackrock-world-energy-d2-usd-fund"
@@ -570,44 +567,44 @@
   },
   "143": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0411709560",
    "isin_checked": true,
    "name": "BGF ASIAN DRAGON \"D2\" (USD) ACC",
-   "nav": 72.24,
+   "nav": 72.82,
    "src": "BlackRock",
    "src_name": "BGF Asian Dragon Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229404/blackrock-asian-dragon-d2-usd-fund"
   },
   "145": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0719319435",
    "isin_checked": true,
    "name": "BGF CHINA BOND \"D2\" (USD) ACC",
-   "nav": 16.97,
+   "nav": 17.01,
    "src": "BlackRock",
    "src_name": "BGF China Bond Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/228438/blackrock-renminbi-bond-d2-usd-fund"
   },
   "146": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU1984140423",
    "isin_checked": true,
    "name": "BGF CONTINENTAL EUROPEAN FLEXIBLE \"D2\" (USD) ACC",
-   "nav": 63.11,
+   "nav": 63.31,
    "src": "BlackRock",
    "src_name": "BGF Continental European Flexible Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/308644/blackrock-continental-european-flexible-fund"
   },
   "147": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU1564329206",
    "isin_checked": true,
    "name": "BGF DYNAMIC HIGH INCOME \"D2\" (USD) ACC",
-   "nav": 15.62,
+   "nav": 15.65,
    "src": "BlackRock",
    "src_name": "BGF Dynamic High Income Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/292581/blackrock-dynamic-high-income-fund"
@@ -634,55 +631,55 @@
   },
   "150": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0827877472",
    "isin_checked": true,
    "name": "BGF EURO BOND \"D2\" (USD) ACC",
-   "nav": 31.32,
+   "nav": 31.29,
    "src": "BlackRock",
    "src_name": "BGF Euro Bond Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241480/blackrock-euro-bond-d2-usd-fund"
   },
   "151": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0827878280",
    "isin_checked": true,
    "name": "BGF EURO MARKETS \"D2\" (USD) ACC",
-   "nav": 67.56,
+   "nav": 67.81,
    "src": "BlackRock",
    "src_name": "BGF Euro-Markets Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243805/blackrock-euro-markets-d2-usd-fund"
   },
   "152": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0411709727",
    "isin_checked": true,
    "name": "BGF EUROPEAN \"D2\" (USD) ACC",
-   "nav": 261.86,
+   "nav": 262.39,
    "src": "BlackRock",
    "src_name": "BGF European Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/229654/blackrock-european-d2-usd-fund"
   },
   "153": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU1984140779",
    "isin_checked": true,
    "name": "BGF EUROPEAN EQUITY INCOME \"D2\" (USD) ACC",
-   "nav": 41.16,
+   "nav": 41.2,
    "src": "BlackRock",
    "src_name": "BGF European Equity Income Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/308645/blackrock-european-equity-income-fund"
   },
   "154": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0827879411",
    "isin_checked": true,
    "name": "BGF EUROPEAN VALUE \"D2\" (USD) ACC",
-   "nav": 172.52,
+   "nav": 172.91,
    "src": "BlackRock",
    "src_name": "BGF European Value Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/243870/blackrock-european-value-d2-usd-fund"
@@ -729,11 +726,11 @@
   },
   "159": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU0827883108",
    "isin_checked": true,
    "name": "BGF JAPAN SMALL & MIDCAP OPPORTUNITIES \"D2\" (USD) ACC",
-   "nav": 118.31,
+   "nav": 119.75,
    "src": "BlackRock",
    "src_name": "BGF Japan Small & MidCap Opportunities Fund",
    "url": "https://www.blackrock.com/ae/intermediaries/products/241684/blackrock-japan-small-midcap-opps-d2-usd-fund"
