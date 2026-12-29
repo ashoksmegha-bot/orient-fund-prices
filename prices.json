@@ -1,7 +1,9 @@
 {
- "checked_utc": "2026-12-29T07:07:38Z",
+ "checked_utc": "2026-12-29T17:18:13Z",
  "count": 99,
- "errors": [],
+ "errors": [
+  "090 FT: TimeoutError The read operation timed out"
+ ],
  "funds": {
   "057": {
    "cur": "USD",
@@ -45,10 +47,10 @@
   },
   "063": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0976566736",
    "name": "FRANKLIN TECHNOLOGY \"W\" (USD) ACC",
-   "nav": 88.35,
+   "nav": 88.05,
    "src": "FT Markets",
    "src_name": "Franklin Technology Fund W (Acc) USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976566736:USD"
@@ -125,10 +127,10 @@
   },
   "074": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0792613431",
    "name": "TEMPLETON GLOBAL TOTAL RETURN \"W\" (USD) ACC",
-   "nav": 12.09,
+   "nav": 12.03,
    "src": "FT Markets",
    "src_name": "Templeton Global Total Return Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792613431:USD"
@@ -222,14 +224,15 @@
    "nav": 409.12,
    "src": "FT Markets",
    "src_name": "FTGF ClearBridge US Large Cap Growth Fund Class X US$ Accumulating",
+   "stale": true,
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=IE00BVG1NY86:USD"
   },
   "091": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0792612896",
    "name": "TEMPLETON ASIAN GROWTH \"W\" (USD) ACC",
-   "nav": 19.64,
+   "nav": 19.53,
    "src": "FT Markets",
    "src_name": "Templeton Asian Growth Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612896:USD"
@@ -246,10 +249,10 @@
   },
   "093": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0792612466",
    "name": "FRANKLIN U.S. OPPORTUNITIES \"W\" (USD) ACC",
-   "nav": 59.27,
+   "nav": 59.04,
    "src": "FT Markets",
    "src_name": "Franklin U.S. Opportunities Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612466:USD"
@@ -417,10 +420,10 @@
   },
   "120": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0976566496",
    "name": "FRANKLIN BIOTECHNOLOGY DISCOVERY \"W\" (USD) ACC",
-   "nav": 35.64,
+   "nav": 35.21,
    "src": "FT Markets",
    "src_name": "Franklin Biotechnology Discovery Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976566496:USD"
@@ -477,10 +480,10 @@
   },
   "129": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0792612383",
    "name": "FRANKLIN INDIA \"W\" (USD) ACC",
-   "nav": 37.34,
+   "nav": 37.33,
    "src": "FT Markets",
    "src_name": "Franklin India Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0792612383:USD"
@@ -807,10 +810,10 @@
   },
   "168": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU0976564954",
    "name": "TEMPLETON LATIN AMERICA \"W\" (USD) ACC",
-   "nav": 10.52,
+   "nav": 10.45,
    "src": "FT Markets",
    "src_name": "Templeton Latin America Fund W(acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU0976564954:USD"
@@ -857,10 +860,10 @@
   },
   "176": {
    "cur": "USD",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "isin": "LU1586275312",
    "name": "FRANKLIN INCOME \"W\" (USD) ACC",
-   "nav": 17.11,
+   "nav": 17.1,
    "src": "FT Markets",
    "src_name": "Franklin Income Fund W(Acc)USD",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1586275312:USD"
