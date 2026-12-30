@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-30T06:26:56Z",
+ "checked_utc": "2026-12-30T17:01:13Z",
  "count": 99,
  "errors": [],
  "funds": {
@@ -787,10 +787,10 @@
   },
   "166": {
    "cur": "USD",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "isin": "LU1039522393",
    "name": "RASMALA GLOBAL SUKUK \"A\" (USD) ACC",
-   "nav": 148.42,
+   "nav": 148.28,
    "src": "FT Markets",
    "src_name": "Rasmala Investment Funds - Rasmala Global Sukuk Fund Rasmala USD Acc",
    "url": "https://markets.ft.com/data/funds/tearsheet/summary?s=LU1039522393:USD"
@@ -907,11 +907,11 @@
   },
   "181": {
    "cur": "USD",
-   "date": "2026-12-23",
+   "date": "2026-12-29",
    "isin": "IE00B62WG306",
    "isin_checked": true,
    "name": "ISHARES DEVELOPED WORLD INDEX (IE) \"I\" (USD) ACC",
-   "nav": 47.15,
+   "nav": 47.31,
    "src": "BlackRock",
    "src_name": "iShares Developed World Index Fund (IE)",
    "url": "https://www.blackrock.com/ch/individual/en/products/228634/blackrock-blk-developed-world-index-inst-acc-usd-fund"
